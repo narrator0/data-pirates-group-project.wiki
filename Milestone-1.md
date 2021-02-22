@@ -7,6 +7,8 @@ We use Figma for design. See [here](https://www.figma.com/file/Q8BGPoOSwwNQl8cQ3
 
 ## Third Party Libraries
  
+* FirebaseAuth
+
 ## Server Support
 
 Firebase.
