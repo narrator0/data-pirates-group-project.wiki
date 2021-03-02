@@ -17,7 +17,7 @@ We also added a new VC called "notification" to notify users when they have a me
 
 Hao, Chloe, and Subin then worked on creating the new design and fixing the front-end for our app. Justin and Jessica set up the access to retrieve LinkedIn information and database to store user data.
 
-Our magical moment will be a pre-filled- user profile for first-time user. After users sign in for the first time, We will display a pre-filled profile where information were retrieved from their LinkedIn Account. If time allowed, we may also implement a matching system that prompt users to choose keywords during the sign up to auto-generate profiles on the Home screen that match their preferences. 
+Our magical moment will be having mentors with the users' LinkedIn. After users sign in with their LinkedIn, they are able to see a list of mentors and select a mentor to send a request for the mentorship. If a mentee requests, the notification will be listed, and the mentor can decline or accept the request.
 
 ## What we plan to do
 
@@ -49,4 +49,3 @@ Our goal by Milestone 2 is to be able to demo functioning pages (all except the 
 |Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/17#issue-581812231|
 |Haoh|Transition to FirstTimeLoginViewController for first-time user. Update user login backend storage | https://github.com/narrator0/data-pirates-group-project/pull/18#issue-582292902|
 |Haoh|Remove all .swift files and info.plist from the outer directory|https://github.com/narrator0/data-pirates-group-project/pull/19|
-
