@@ -17,13 +17,13 @@ We also added a new VC called "notification" to notify users when they have a me
 
 Hao, Chloe, and Subin then worked on creating the new design and fixing the front-end for our app. Justin and Jessica set up the access to retrieve LinkedIn information and database to store user data.
 
-Our magical moment will be having mentors with the users' LinkedIn. After users sign in with their LinkedIn, they are able to see a list of mentors and select a mentor to send a request for the mentorship. If a mentee requests, the notification will be listed, and the mentor can decline or accept the request.
+For our magical moment, we are planning to collect user's location information and suggest mentors where they are able to meet in person. Once a user logs in, the app will priorities those mentors that are near the user.
 
 ## What we plan to do
 
 Our goal by Sunday is to (1) fully complete Sign in, Home, and Setting and (2) display User Profile properly by the our Sunday standup meeting. A more detailed work distribution is the following:
 
-1. Subin and Chloe should implement the new design and features on xcode for the front end, including all VC views and the navigation bar on the bottom. 
+1. Subin and Chloe should implement the new design and features on Xcode for the front end, including all VC views and the navigation bar on the bottom. 
 2. Justin and Jessica should retrieve the correct user data from the database to display such information on the front end. They should also set up security and getting the user data to be displayed on a user profile after a user signs up with their LinkedIn for the first time. (AKA, the magical moment)
 3. Hao should implement the Setting Page and parts of User Profile page (e.g. a symbol on the page that distinguish a "mentor" from a "mentee"), and then help Justin and Jessica complete the backend codes to retrieve user data safely from database.
 
