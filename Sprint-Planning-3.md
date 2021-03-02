@@ -29,7 +29,7 @@ Our goal by Sunday is to (1) fully complete Sign in, Home, and Setting and (2) d
 
 Our goal by Milestone 2 is to be able to demo functioning pages (all except the "Notification" page). 
 
-## Pull requests links:
+## Pull Requests links:
 | Author      | Description | Links|
 | ----------- | ----------- |------|
 |  Haoh    |   Update milestone1    | https://github.com/narrator0/data-pirates-group-project/pull/2#issue-577273765|
@@ -46,6 +46,6 @@ Our goal by Milestone 2 is to be able to demo functioning pages (all except the 
 |Subin||https://github.com/narrator0/data-pirates-group-project/pull/13#issue-581266626|
 |Chloe|Add scrolling profile page and tab bar for homepage and profile page|https://github.com/narrator0/data-pirates-group-project/pull/15#issue-581611991|
 |Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/16#issue-581808597|
-|Subin|update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/17#issue-581812231|
+|Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/17#issue-581812231|
 |Haoh|Transition to FirstTimeLoginViewController for first-time user. Update user login backend storage | https://github.com/narrator0/data-pirates-group-project/pull/18#issue-582292902|
 
