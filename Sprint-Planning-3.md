@@ -40,10 +40,10 @@ Our goal by Milestone 2 is to be able to demo functioning pages (all except the 
 |Justin|Linkedin login and user data streamed to firebase firestore|https://github.com/narrator0/data-pirates-group-project/pull/7#issue-579674011|
 |Chloe| Add profile and home page frontend|https://github.com/narrator0/data-pirates-group-project/pull/8#issue-579916893|
 |Jessica| Update sprint planning #3 | https://github.com/narrator0/data-pirates-group-project/pull/9#issue-580648403|
-|Subin||https://github.com/narrator0/data-pirates-group-project/pull/10#issue-581185579|
-|Subin||https://github.com/narrator0/data-pirates-group-project/pull/11#issue-581250126|
+|Subin|Create transitions between views and finished some part of autolayout|https://github.com/narrator0/data-pirates-group-project/pull/10#issue-581185579|
+|Subin|Create transitions between views and finished some part of autolayout|https://github.com/narrator0/data-pirates-group-project/pull/11#issue-581250126|
 |Subin|Create transitions between views and finished some part of autolayout|https://github.com/narrator0/data-pirates-group-project/pull/12#issue-581261876|
-|Subin||https://github.com/narrator0/data-pirates-group-project/pull/13#issue-581266626|
+|Subin|Create transitions between views and finished some part of autolayout|https://github.com/narrator0/data-pirates-group-project/pull/13#issue-581266626|
 |Chloe|Add scrolling profile page and tab bar for homepage and profile page|https://github.com/narrator0/data-pirates-group-project/pull/15#issue-581611991|
 |Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/16#issue-581808597|
 |Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/17#issue-581812231|
