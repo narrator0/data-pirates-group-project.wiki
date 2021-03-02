@@ -48,4 +48,5 @@ Our goal by Milestone 2 is to be able to demo functioning pages (all except the 
 |Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/16#issue-581808597|
 |Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/17#issue-581812231|
 |Haoh|Transition to FirstTimeLoginViewController for first-time user. Update user login backend storage | https://github.com/narrator0/data-pirates-group-project/pull/18#issue-582292902|
+|Haoh|Remove all .swift files and info.plist from the outer directory|https://github.com/narrator0/data-pirates-group-project/pull/19|
 
