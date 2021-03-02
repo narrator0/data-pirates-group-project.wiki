@@ -28,3 +28,24 @@ Our goal by Sunday is to (1) fully complete Sign in, Home, and Setting and (2) d
 3. Hao should implement the Setting Page and parts of User Profile page (e.g. a symbol on the page that distinguish a "mentor" from a "mentee"), and then help Justin and Jessica complete the backend codes to retrieve user data safely from database.
 
 Our goal by Milestone 2 is to be able to demo functioning pages (all except the "Notification" page). 
+
+## Pull requests links:
+| Author      | Description | Links|
+| ----------- | ----------- |------|
+|  Haoh    |   Update milestone1    | https://github.com/narrator0/data-pirates-group-project/pull/2#issue-577273765|
+| Subin  |    Update frontend element for sign in and sign up |https://github.com/narrator0/data-pirates-group-project/pull/3#issue-577310052|
+| Subin | Update frontend element for sign in and sign up | https://github.com/narrator0/data-pirates-group-project/pull/4#issue-578135585|
+|Justin|Dependency pods for firebase and GoogleService-Info.plist to connect firebase app to xcode app | https://github.com/narrator0/data-pirates-group-project/pull/5#issue-578235128|
+|Jessica|Added a UI button on the front-end to redirect to a WebViewController that prompts user to sign in with their LinkedIn profile. Fetch data from LinkedIn using access token and store each user's profile|https://github.com/narrator0/data-pirates-group-project/pull/6#issue-579068246|
+|Justin|Linkedin login and user data streamed to firebase firestore|https://github.com/narrator0/data-pirates-group-project/pull/7#issue-579674011|
+|Chloe| Add profile and home page frontend|https://github.com/narrator0/data-pirates-group-project/pull/8#issue-579916893|
+|Jessica| Update sprint planning #3 | https://github.com/narrator0/data-pirates-group-project/pull/9#issue-580648403|
+|Subin||https://github.com/narrator0/data-pirates-group-project/pull/10#issue-581185579|
+|Subin||https://github.com/narrator0/data-pirates-group-project/pull/11#issue-581250126|
+|Subin|Create transitions between views and finished some part of autolayout|https://github.com/narrator0/data-pirates-group-project/pull/12#issue-581261876|
+|Subin||https://github.com/narrator0/data-pirates-group-project/pull/13#issue-581266626|
+|Chloe|Add scrolling profile page and tab bar for homepage and profile page|https://github.com/narrator0/data-pirates-group-project/pull/15#issue-581611991|
+|Subin|Update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/16#issue-581808597|
+|Subin|update for Notification page (mentor)|https://github.com/narrator0/data-pirates-group-project/pull/17#issue-581812231|
+|Haoh|Transition to FirstTimeLoginViewController for first-time user. Update user login backend storage | https://github.com/narrator0/data-pirates-group-project/pull/18#issue-582292902|
+
