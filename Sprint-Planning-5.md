@@ -1,0 +1,26 @@
+
+## Updated Figma Link
+https://www.figma.com/file/Q8BGPoOSwwNQl8cQ3BwHen/Data-Pirates-App-Prototype?node-id=45%3A0
+
+## Link to Trello Board
+https://trello.com/b/DL6QL9XR/data-pirates
+
+## Summary of Project
+
+For our project, we would like to create an app that provides a platform for people who want to get connected as mentors and mentees. Users can view profiles and send request mentorship to receive the other's contact information. 
+
+## What we did
+For this sprint, we implemented the matching algorithm for the questionnaire that users will encounter when they first sign up to use our app. The users are asked to fill out optional information about themselves to be displayed on their profile and then pick their preferences for the mentorship. After a match has been found, the mentee can send a request to the mentor to accept. We added an extra banner on the top of the app after the request is sent to notify the mentee that action is completed. Then, mentee would be redirected to the home page.
+
+We also finished the notification view page. This page now successfully display the requests a mentor receives from prospective mentees. Once a mentor accepts the request, the mentee should immediately be displayed in the above table cell under "current mentees." We now have the full functionality of the flow of the app from login/sign up with a LinkedIn Account to matching and building a mentorship.
+
+
+## What we plan to do
+Now that we have a full functioning app, we are planning to add extra features to create more magical moment for our app. The first feature we would like to include is the location. We plan to change the home view to allow users to find other users within a certain proximity. The users should be able use a filter to do so. This will be an additional magical moment where the user is able to discover mentors by proximity in case they find such feature useful.
+
+Additionally, we are also creating a redirection to the actual LinkedIn app after a mentorship is built. Mentors and mentees should be able to visit each other's profile and see the "Chat on LinkedIn" button instead of the "Request Mentorship", which redirects the user to the profile owner's actual LinkedIn account and chat on the app. The purpose of this function is to make the communication between mentors and mentees flow more smoothly.
+
+
+## Pull Requests links:
+| Author      | Description | Links|
+| ----------- | ----------- |------|
