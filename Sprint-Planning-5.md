@@ -16,9 +16,9 @@ We also finished the notification view page. This page now successfully display 
 
 
 ## What we plan to do
-Now that we have a full functioning app, we are planning to add extra features to create more magical moment for our app. The first feature we would like to include is the location. We plan to change the home view to allow users to find other users within a certain proximity. The users should be able use a filter to do so. This will be an additional magical moment where the user is able to discover mentors by proximity in case they find such feature useful.
+Now that we have a full functioning app, we are planning to add extra features to create more magical moment for our app as our last push before the final submission. The first feature we would like to include is the location. We plan to change the home view to allow users to find other users within a certain distance. The users should be able use a filter to do so. This will be an additional magical moment where the user is able to discover mentors by proximity in case they find such feature useful. Instead of using real-time location of every user, our method of implementation will log every user's last login location on gps in the backend and compare the data to current user's login location. 
 
-Additionally, we are also creating a redirection to the actual LinkedIn app after a mentorship is built. Mentors and mentees should be able to visit each other's profile and see the "Chat on LinkedIn" button instead of the "Request Mentorship", which redirects the user to the profile owner's actual LinkedIn account and chat on the app. The purpose of this function is to make the communication between mentors and mentees flow more smoothly.
+Additionally, we are also creating a redirection to the actual LinkedIn app after a mentorship is built. Mentors and mentees should be able to visit each other's profile and see a "Chat on LinkedIn" button instead of the existing "Request Mentorship" button we have, which redirects the user to the profile owner's actual LinkedIn account and chat on the app. The purpose of this function is to make the communication between mentors and mentees flow more smoothly.
 
 
 ## Pull Requests links:
