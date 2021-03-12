@@ -23,6 +23,7 @@ Additionally, we are also creating a redirection to the actual LinkedIn app afte
 
 ## Pull Requests links:
 | Author      | Description | Links|
+| ----------- | ----------- |------|
 | Haoh | Add test generator |https://github.com/narrator0/data-pirates-group-project/pull/30|
 | Jessica | Store and Display mentor/mentee info in QuestionnaireVC |https://github.com/narrator0/data-pirates-group-project/pull/31|
 | Haoh | Feature/matching |https://github.com/narrator0/data-pirates-group-project/pull/32|
