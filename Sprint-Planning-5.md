@@ -23,11 +23,20 @@ Additionally, we are also creating a redirection to the actual LinkedIn app afte
 
 ## Pull Requests links:
 | Author      | Description | Links|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
-| ----------- | ----------- |------|
+| Haoh | Add test generator |https://github.com/narrator0/data-pirates-group-project/pull/30|
+| Jessica | Store and Display mentor/mentee info in QuestionnaireVC |https://github.com/narrator0/data-pirates-group-project/pull/31|
+| Haoh | Feature/matching |https://github.com/narrator0/data-pirates-group-project/pull/32|
+| Haoh | Set default value for UIViewPicker |https://github.com/narrator0/data-pirates-group-project/pull/33|
+| Chloe | Fix/spacing home view  |https://github.com/narrator0/data-pirates-group-project/pull/34|
+| Haoh | Fix authentication flow |https://github.com/narrator0/data-pirates-group-project/pull/35|
+| Subin | change features |https://github.com/narrator0/data-pirates-group-project/pull/36|
+| Justin | Notification page |https://github.com/narrator0/data-pirates-group-project/pull/37|
+| Chloe | Frontend/fix warnings |https://github.com/narrator0/data-pirates-group-project/pull/38|
+| Chloe | fix warnings in all VCs |https://github.com/narrator0/data-pirates-group-project/pull/39|
+| Justin | Notification page |https://github.com/narrator0/data-pirates-group-project/pull/40|
+| Justin | Notification page |https://github.com/narrator0/data-pirates-group-project/pull/41|
+| Haoh | Fix/project settings |https://github.com/narrator0/data-pirates-group-project/pull/42|
+| Subin | auto layout and add constraints |https://github.com/narrator0/data-pirates-group-project/pull/43|
+| Chloe | Add request for mentorship in congrats VC |https://github.com/narrator0/data-pirates-group-project/pull/44|
+| Chloe | fix frontend bugs |https://github.com/narrator0/data-pirates-group-project/pull/45|
+| Jessica | add Sprint Planning 5 wiki |https://github.com/narrator0/data-pirates-group-project/pull/46|
